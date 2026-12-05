@@ -99,11 +99,11 @@ export default function HowItWorksPage() {
               BeamJoy-Revived 2.0 or later.
             </>,
             <>
-              Player: open <B>BeamJoy Live</B> in BeamJoy&apos;s main window (or press <B>Shift+F4</B>), pick{" "}
-              <B>Link account</B>, approve the code in the browser that opens.
+              Player: open BeamJoy&apos;s menu (<B>F4</B>), go to <B>BeamJoy Live</B>, pick <B>Link account</B>, and
+              approve the code in the browser that opens.
             </>,
             <>
-              Upload a race with every detail from the <B>Upload</B> tab, aerial shot included. Laps you drive on listed
+              Pick <B>Upload a race</B> on the same page to send one with every detail, aerial shot included. Laps you drive on listed
               routes go to their leaderboards, the ones BeamJoy would count: standing and flying starts apart, no pit
               laps, nothing from a disqualified run.
             </>,
